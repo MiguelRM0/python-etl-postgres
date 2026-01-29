@@ -1,0 +1,5 @@
+ CustomerID | FirstName | LastName |     Email      |     Phone     |       Address       |  City   | State 
+------------+-----------+----------+----------------+---------------+---------------------+---------+-------
+        100 | Carol     | Shaw     | cshaw0@mlb.com | (206)804-8771 | 8157 Longview Court | Seattle | WA
+(1 row)
+

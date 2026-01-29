@@ -1,0 +1,38 @@
+PostgreSQL database cluster: One PostgreSQL server instance + the dircetory on disk where it stores all its data and metadata. Kinda like Postgres Home Folder
+Quick comparison 
+Term	    Meaning
+Cluster	    One Postgres instance + data directory
+Database    Logical DB inside the cluster
+Schema	    Namespace inside a database
+Table	    Data structure
+
+
+My current structure of having the cluster inside my project means I cannot share this server with other project. 
+
+This is the usual set up: 
+- Have one system-level cluster (Homebrew default)
+
+- Create a database per project
+However for this project this is okay since this data will probably get deleted once done. 
+
+Rule of thumb
+multiple projects → multiple databases
+Different environments or versions → multiple clusters
+
+# Initialize the database cluster
+initdb -D /path/to/your/data/directory
+
+# Start the server
+pg_ctl -D /path/to/your/data/directory start
+
+
+psycopg2 → Postgres driver
+sqlalchemy → connection + engine abstraction
+pandas → DataFrame I/O
+
+A .env file is a plain text file that stores environment variables.
+
+Helpful PostgreSQL commands: pgdata is the database cluster
+pg_ctl -D pgdata status
+pg_ctl -D pgdata start
+pg_ctl -D pgdata stop

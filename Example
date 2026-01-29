@@ -1,0 +1,304 @@
+ State |       City        | CustomerCount 
+-------+-------------------+---------------
+ DC    | Washington        |            53
+ NY    | New York City     |            21
+ TX    | Houston           |            19
+ TX    | El Paso           |            16
+ MO    | Kansas City       |            16
+ IL    | Chicago           |            14
+ GA    | Atlanta           |            14
+ FL    | Miami             |            13
+ CA    | Los Angeles       |            12
+ OH    | Dayton            |            12
+ TX    | San Antonio       |            11
+ IA    | Des Moines        |            11
+ FL    | Jacksonville      |            11
+ TX    | Dallas            |            11
+ NC    | Raleigh           |            11
+ PA    | Philadelphia      |            11
+ VA    | Richmond          |            10
+ AL    | Birmingham        |            10
+ OH    | Cincinnati        |            10
+ AZ    | Phoenix           |            10
+ MN    | Minneapolis       |             9
+ OK    | Oklahoma City     |             9
+ KS    | Wichita           |             9
+ CA    | San Diego         |             9
+ TN    | Memphis           |             9
+ CA    | Sacramento        |             8
+ TX    | Austin            |             8
+ MN    | Saint Paul        |             8
+ FL    | Tampa             |             7
+ CO    | Colorado Springs  |             7
+ CO    | Denver            |             7
+ NC    | Winston Salem     |             7
+ NY    | Buffalo           |             7
+ LA    | New Orleans       |             6
+ TX    | Fort Worth        |             6
+ UT    | Salt Lake City    |             6
+ WI    | Milwaukee         |             6
+ FL    | Pensacola         |             6
+ CA    | San Jose          |             6
+ IN    | Indianapolis      |             6
+ VA    | Roanoke           |             6
+ MO    | Saint Louis       |             6
+ TX    | Amarillo          |             6
+ MD    | Baltimore         |             6
+ PA    | Erie              |             6
+ MI    | Lansing           |             5
+ SD    | Sioux Falls       |             5
+ NV    | Las Vegas         |             5
+ FL    | Naples            |             5
+ WA    | Seattle           |             5
+ AL    | Montgomery        |             5
+ CA    | Oakland           |             5
+ NC    | Charlotte         |             5
+ CA    | Fresno            |             5
+ FL    | Orlando           |             5
+ IN    | Evansville        |             5
+ OH    | Toledo            |             5
+ MD    | Silver Spring     |             5
+ TN    | Knoxville         |             5
+ AZ    | Tucson            |             5
+ MI    | Grand Rapids      |             5
+ FL    | Fort Lauderdale   |             5
+ ID    | Boise             |             5
+ OH    | Cleveland         |             4
+ CA    | San Francisco     |             4
+ MA    | Boston            |             4
+ OH    | Akron             |             4
+ NY    | Albany            |             4
+ WV    | Charleston        |             4
+ TX    | Corpus Christi    |             4
+ AL    | Mobile            |             4
+ CT    | Stamford          |             4
+ CT    | Hartford          |             4
+ TX    | Spring            |             4
+ IL    | Springfield       |             4
+ TN    | Nashville         |             4
+ OH    | Columbus          |             4
+ NY    | Brooklyn          |             4
+ NY    | Rochester         |             4
+ OK    | Tulsa             |             4
+ LA    | Baton Rouge       |             4
+ IL    | Peoria            |             4
+ WV    | Huntington        |             4
+ IN    | Fort Wayne        |             4
+ RI    | Providence        |             4
+ KS    | Topeka            |             3
+ CA    | Inglewood         |             3
+ UT    | Provo             |             3
+ WV    | Morgantown        |             3
+ AR    | Fort Smith        |             3
+ NH    | Manchester        |             3
+ NJ    | Trenton           |             3
+ TX    | Tyler             |             3
+ FL    | Tallahassee       |             3
+ CA    | Pasadena          |             3
+ NJ    | Paterson          |             3
+ SC    | Columbia          |             3
+ PA    | Pittsburgh        |             3
+ CA    | Bakersfield       |             3
+ NC    | Greensboro        |             3
+ NY    | Bronx             |             3
+ MN    | Duluth            |             3
+ WA    | Olympia           |             3
+ CA    | Moreno Valley     |             3
+ NE    | Omaha             |             3
+ MN    | Young America     |             3
+ PA    | Wilkes Barre      |             3
+ GA    | Savannah          |             3
+ CA    | Richmond          |             3
+ KS    | Shawnee Mission   |             3
+ CA    | Anaheim           |             3
+ FL    | Melbourne         |             3
+ WA    | Spokane           |             3
+ OR    | Portland          |             3
+ VA    | Alexandria        |             3
+ TX    | Arlington         |             3
+ AL    | Huntsville        |             3
+ WA    | Tacoma            |             3
+ DE    | Wilmington        |             3
+ NE    | Lincoln           |             3
+ NY    | Jamaica           |             3
+ WI    | Madison           |             3
+ CA    | Stockton          |             3
+ KY    | Lexington         |             3
+ MS    | Jackson           |             3
+ LA    | Shreveport        |             3
+ AZ    | Mesa              |             2
+ AK    | Fairbanks         |             2
+ IN    | South Bend        |             2
+ TX    | Waco              |             2
+ MO    | Columbia          |             2
+ OH    | Youngstown        |             2
+ SC    | Aiken             |             2
+ HI    | Honolulu          |             2
+ MA    | Springfield       |             2
+ TX    | Lubbock           |             2
+ MI    | Saginaw           |             2
+ CT    | New Haven         |             2
+ OH    | Canton            |             2
+ AZ    | Apache Junction   |             2
+ TX    | Laredo            |             2
+ WY    | Cheyenne          |             2
+ FL    | Clearwater        |             2
+ TX    | Pasadena          |             2
+ CA    | Fullerton         |             2
+ NJ    | Elizabeth         |             2
+ MT    | Bozeman           |             2
+ MI    | Flint             |             2
+ VA    | Herndon           |             2
+ MI    | Detroit           |             2
+ VA    | Lynchburg         |             2
+ CT    | Waterbury         |             2
+ PA    | Harrisburg        |             2
+ AZ    | Chandler          |             2
+ NM    | Albuquerque       |             2
+ IL    | Champaign         |             2
+ GA    | Albany            |             2
+ MD    | Frederick         |             2
+ OK    | Norman            |             2
+ SC    | Greenville        |             2
+ PA    | Reading           |             2
+ CO    | Englewood         |             2
+ OH    | Warren            |             2
+ CA    | Sunnyvale         |             2
+ CT    | West Hartford     |             2
+ SC    | Beaufort          |             2
+ FL    | Boca Raton        |             2
+ NY    | Syracuse          |             2
+ FL    | West Palm Beach   |             2
+ AZ    | Prescott          |             2
+ KY    | Louisville        |             2
+ CO    | Pueblo            |             2
+ FL    | Pompano Beach     |             2
+ CA    | San Bernardino    |             2
+ MO    | Jefferson City    |             2
+ CA    | Santa Clara       |             2
+ FL    | Hollywood         |             2
+ FL    | Daytona Beach     |             2
+ SC    | Charleston        |             2
+ MS    | Hattiesburg       |             1
+ CO    | Aurora            |             1
+ PA    | New Castle        |             1
+ FL    | Fort Myers        |             1
+ WA    | Vancouver         |             1
+ FL    | Panama City       |             1
+ NY    | Schenectady       |             1
+ TX    | Gatesville        |             1
+ FL    | Bonita Springs    |             1
+ CT    | Danbury           |             1
+ DE    | Newark            |             1
+ WA    | Kent              |             1
+ MA    | Worcester         |             1
+ NM    | Santa Fe          |             1
+ NY    | Yonkers           |             1
+ VA    | Charlottesville   |             1
+ CT    | Fairfield         |             1
+ GA    | Lawrenceville     |             1
+ MA    | Woburn            |             1
+ CA    | Orange            |             1
+ KY    | Migrate           |             1
+ TX    | College Station   |             1
+ GA    | Athens            |             1
+ NJ    | Newark            |             1
+ UT    | Ogden             |             1
+ OH    | Springfield       |             1
+ AL    | Anniston          |             1
+ LA    | Alexandria        |             1
+ IA    | Iowa City         |             1
+ MI    | Dearborn          |             1
+ FL    | Winter Haven      |             1
+ TX    | Irving            |             1
+ VA    | Newport News      |             1
+ IL    | Rockford          |             1
+ CO    | Fort Collins      |             1
+ TX    | Killeen           |             1
+ TX    | Galveston         |             1
+ LA    | Metairie          |             1
+ SC    | Anderson          |             1
+ NC    | Durham            |             1
+ FL    | Lehigh Acres      |             1
+ MI    | Troy              |             1
+ CA    | Long Beach        |             1
+ FL    | Saint Petersburg  |             1
+ TX    | Wichita Falls     |             1
+ TX    | Garland           |             1
+ NV    | Reno              |             1
+ CA    | Whittier          |             1
+ MI    | Ann Arbor         |             1
+ VA    | Hampton           |             1
+ MN    | Rochester         |             1
+ CA    | Lancaster         |             1
+ AZ    | Scottsdale        |             1
+ FL    | Fort Pierce       |             1
+ TX    | Bryan             |             1
+ NC    | Wilmington        |             1
+ CA    | Riverside         |             1
+ OH    | Lima              |             1
+ VA    | Manassas          |             1
+ NY    | Great Neck        |             1
+ CO    | Boulder           |             1
+ FL    | Homestead         |             1
+ CA    | Huntington Beach  |             1
+ IL    | Schaumburg        |             1
+ OK    | Edmond            |             1
+ TX    | Temple            |             1
+ CA    | Alhambra          |             1
+ MT    | Billings          |             1
+ FL    | North Port        |             1
+ CA    | Irvine            |             1
+ GA    | Duluth            |             1
+ MS    | Columbus          |             1
+ NY    | Staten Island     |             1
+ NY    | New Hyde Park     |             1
+ CA    | Visalia           |             1
+ MN    | Saint Cloud       |             1
+ NY    | White Plains      |             1
+ AK    | Anchorage         |             1
+ IL    | Carol Stream      |             1
+ IL    | Bloomington       |             1
+ TX    | Denton            |             1
+ GA    | Norcross          |             1
+ CA    | Petaluma          |             1
+ MO    | Springfield       |             1
+ IN    | Anderson          |             1
+ MN    | Monticello        |             1
+ CA    | Glendale          |             1
+ AR    | Little Rock       |             1
+ KY    | Frankfort         |             1
+ ME    | Portland          |             1
+ MD    | Bowie             |             1
+ MA    | Cambridge         |             1
+ FL    | Lakeland          |             1
+ NV    | Henderson         |             1
+ CA    | Palmdale          |             1
+ GA    | Decatur           |             1
+ GA    | Columbus          |             1
+ NC    | High Point        |             1
+ CA    | South Lake Tahoe  |             1
+ IL    | Joliet            |             1
+ FL    | Ocala             |             1
+ CA    | Modesto           |             1
+ TX    | Beaumont          |             1
+ SC    | Florence          |             1
+ WI    | Racine            |             1
+ ID    | Pocatello         |             1
+ MO    | Independence      |             1
+ ID    | Idaho Falls       |             1
+ FL    | Lake Worth        |             1
+ NY    | Hicksville        |             1
+ MI    | Muskegon          |             1
+ AR    | North Little Rock |             1
+ IA    | Cedar Rapids      |             1
+ CA    | Berkeley          |             1
+ PA    | Valley Forge      |             1
+ KY    | London            |             1
+ VA    | Portsmouth        |             1
+ NY    | Flushing          |             1
+ PA    | Johnstown         |             1
+ TN    | Chattanooga       |             1
+ MA    | Waltham           |             1
+(300 rows)
+
